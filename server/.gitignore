@@ -1,0 +1,4 @@
+# That file we don't have to upload on github that all files we put here
+
+node_modules
+config.env
